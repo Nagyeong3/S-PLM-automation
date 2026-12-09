@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "bom": {
+    "extensions": [
+      ".xls",
+      ".xlsx"
+    ],
+    "sheet": "부품",
+    "firstDataRow": 4,
+    "columns": {
+      "partNumber": "B",
+      "nameKo": "G",
+      "nameEn": "H",
+      "cageCode": "Z"
+    }
+  },
+  "drawing": {
+    "extensions": [
+      ".xlsx"
+    ],
+    "sheet": null,
+    "firstDataRow": 4,
+    "columns": {
+      "partNumber": "B",
+      "classification": "AD"
+    }
+  },
+  "classification": {
+    "조립": {
+      "partFamily": "General Part",
+      "drawingType": "조립도"
+    },
+    "단품": {
+      "partFamily": "General Part",
+      "drawingType": "부품도"
+    }
+  },
+  "fields": {
+    "partNumber": "bom.partNumber",
+    "nomenclatureEn": "bom.nameEn",
+    "drawingTitleEn": "bom.nameEn",
+    "nomenclatureKo": "bom.nameKo",
+    "drawingTitleKo": "bom.nameKo",
+    "cageCode": "bom.cageCode"
+  },
+  "optionalFields": [
+    "cageCode"
+  ],
+  "fixedOptions": null,
+  "submission": {
+    "button": "Done",
+    "successIndicator": null
+  }
+}
